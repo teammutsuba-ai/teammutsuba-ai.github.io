@@ -16,3 +16,7 @@ Team Mutsuba の公開ページ（GitHub Pages）。 https://teammutsuba-ai.gith
 コットンまきまき: `CottonCollector` のリポジトリで `Store/privacy/言語.md` を直し、`python Tools/build_privacy.py` でページを作り、`Store/privacy/site/` の中身を `cotton-spools/privacy/` に写して push する。
 
 アプリを足す時は、`アプリ名/privacy/` を作り、`index.html` に行を足す。
+
+## コミットの名前
+
+このリポジトリは公開なので、コミットの作者は「mutsuba」（team.mutsuba@gmail.com）にする。このフォルダの git の設定に入れてある（`git config user.name` / `user.email`）。別の機械で使う時は、最初に同じ設定を入れる。個人の名前で push しない。
