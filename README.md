@@ -10,6 +10,7 @@ Team Mutsuba の公開ページ（GitHub Pages）。 https://teammutsuba-ai.gith
 | `cotton-spools/privacy/` | いとぐるまの丘（Spinning Wheel Hill）のプライバシーポリシー。17言語 |
 | `arrowout/privacy/` | ほしながし（Starlit Arrows）のプライバシーポリシー。17言語 |
 | `defrag/privacy/` | 思考整理 - ながめるデフラグ（Mind Defrag）のプライバシーポリシー。17言語 |
+| `watersort/privacy/` | 転瓶（Flip & Pour）のプライバシーポリシー。17言語 |
 | `app-ads.txt` | 広告の販売者の申告（AdMob）。ストアに書いた開発者のサイト（このページ）の一番上に置く決まり。チームの AdMob は1つなので、アプリを足しても行は増えない |
 
 ## 直し方
