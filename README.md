@@ -11,6 +11,7 @@ Team Mutsuba の公開ページ（GitHub Pages）。 https://teammutsuba-ai.gith
 | `arrowout/privacy/` | ほしながし（Starlit Arrows）のプライバシーポリシー。17言語 |
 | `defrag/privacy/` | 思考整理 - ながめるデフラグ（Mind Defrag）のプライバシーポリシー。17言語 |
 | `watersort/privacy/` | 転瓶（Flip & Pour）のプライバシーポリシー。17言語 |
+| `tilepair/privacy/` | 和紙の牌（Washi Tiles）のプライバシーポリシー。17言語 |
 | `app-ads.txt` | 広告の販売者の申告（AdMob）。ストアに書いた開発者のサイト（このページ）の一番上に置く決まり。チームの AdMob は1つなので、アプリを足しても行は増えない |
 
 ## 直し方
@@ -28,3 +29,5 @@ Team Mutsuba の公開ページ（GitHub Pages）。 https://teammutsuba-ai.gith
 このリポジトリは公開なので、コミットの作者は「mutsuba」（team.mutsuba@gmail.com）にする。このフォルダの git の設定に入れてある（`git config user.name` / `user.email`）。別の機械で使う時は、最初に同じ設定を入れる。個人の名前で push しない。
 
 思考整理: `defrag` のリポジトリで `Store/privacy/言語.md` を直し、`python3 Tools/build_privacy.py` でページを作り、`Store/privacy/site/` の中身を `defrag/privacy/` に写して push する。
+
+和紙の牌: `tilepair` のリポジトリで `Store/privacy/言語.md` を直し、`python3 Tools/build_privacy.py` でページを作り、`Store/privacy/site/` の中身を `tilepair/privacy/` に写して push する。
