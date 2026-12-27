@@ -1,0 +1,381 @@
+{
+ "version": 1,
+ "apps": [
+  {
+   "id": "jp.teammutsuba.cottonspools",
+   "ios": "6843272815",
+   "android": "",
+   "icon": "icons/cottonspools.png",
+   "iconRev": "ca9de5cd",
+   "texts": [
+    {
+     "lang": "ja",
+     "name": "いとぐるまの丘：ふわふわ毛糸パズル",
+     "desc": "糸巻きでくるくる、あみぐるみ60体をあつめよう"
+    },
+    {
+     "lang": "en",
+     "name": "Spinning Wheel Hill: Yarn Sort",
+     "desc": "Wind spools, collect amigurumi"
+    },
+    {
+     "lang": "de",
+     "name": "Spinning Wheel Hill: Wolle",
+     "desc": "Wickeln & Amigurumi sammeln"
+    },
+    {
+     "lang": "es",
+     "name": "Spinning Wheel Hill: Lana",
+     "desc": "Enrolla y reúne 60 amigurumis"
+    },
+    {
+     "lang": "fr",
+     "name": "Spinning Wheel Hill: Laine",
+     "desc": "Enroule, réunis 60 amigurumis"
+    },
+    {
+     "lang": "id",
+     "name": "Spinning Wheel Hill: Benang",
+     "desc": "Gulung & kumpulkan amigurumi"
+    },
+    {
+     "lang": "it",
+     "name": "Spinning Wheel Hill: Lana",
+     "desc": "Avvolgi e colleziona amigurumi"
+    },
+    {
+     "lang": "ko",
+     "name": "Spinning Wheel Hill: 털실 감기 퍼즐",
+     "desc": "돌돌 감아서 아미구루미 모으기"
+    },
+    {
+     "lang": "nl",
+     "name": "Spinning Wheel Hill: Wolpuzzel",
+     "desc": "Wind op en spaar 60 amigurumi"
+    },
+    {
+     "lang": "pl",
+     "name": "Spinning Wheel Hill: Włóczka",
+     "desc": "Nawijaj i zbieraj amigurumi"
+    },
+    {
+     "lang": "pt-BR",
+     "name": "Spinning Wheel Hill: Lã",
+     "desc": "Enrole e colecione amigurumis"
+    },
+    {
+     "lang": "ru",
+     "name": "Spinning Wheel Hill: Пряжа",
+     "desc": "Сматывай и собирай амигуруми"
+    },
+    {
+     "lang": "th",
+     "name": "Spinning Wheel Hill: ไหมพรม",
+     "desc": "ม้วนด้าย สะสมตุ๊กตาถัก 60 ตัว"
+    },
+    {
+     "lang": "tr",
+     "name": "Spinning Wheel Hill: Yün",
+     "desc": "Makarayla sar, amigurumi topla"
+    },
+    {
+     "lang": "vi",
+     "name": "Spinning Wheel Hill: Cuộn Len",
+     "desc": "Quấn chỉ, sưu tập amigurumi"
+    },
+    {
+     "lang": "zh-Hans",
+     "name": "Spinning Wheel Hill：毛线卷卷解谜",
+     "desc": "转动线轴，集齐60只钩针娃娃"
+    },
+    {
+     "lang": "zh-Hant",
+     "name": "Spinning Wheel Hill：毛線捲捲解謎",
+     "desc": "轉動線軸，集齊60隻鉤針娃娃"
+    }
+   ]
+  },
+  {
+   "id": "jp.teammutsuba.watersort",
+   "ios": "6843932219",
+   "android": "",
+   "icon": "icons/watersort.png",
+   "iconRev": "bbf5252b",
+   "texts": [
+    {
+     "lang": "ja",
+     "name": "転瓶: 色水ウォーターソートパズル",
+     "desc": "瓶ごと返して解く、難しめの色分けゲーム"
+    },
+    {
+     "lang": "en",
+     "name": "Flip & Pour: Water Sort",
+     "desc": "A tough color bottle puzzle"
+    },
+    {
+     "lang": "de",
+     "name": "Flip & Pour: Wasser sortieren",
+     "desc": "Anspruchsvolles Farben-Puzzle"
+    },
+    {
+     "lang": "es",
+     "name": "Flip & Pour: Ordenar Agua",
+     "desc": "Puzzle difícil de colores"
+    },
+    {
+     "lang": "fr",
+     "name": "Flip & Pour: Tri de l'eau",
+     "desc": "Puzzle de couleurs exigeant"
+    },
+    {
+     "lang": "id",
+     "name": "Flip & Pour: Water Sort",
+     "desc": "Puzzle botol warna menantang"
+    },
+    {
+     "lang": "it",
+     "name": "Flip & Pour: Ordina l'acqua",
+     "desc": "Rompicapo a colori impegnativo"
+    },
+    {
+     "lang": "ko",
+     "name": "Flip & Pour: 물 정렬 퍼즐",
+     "desc": "병을 뒤집어 푸는 어려운 색깔 분류 게임"
+    },
+    {
+     "lang": "nl",
+     "name": "Flip & Pour: Water sorteren",
+     "desc": "Een pittige kleurenpuzzel"
+    },
+    {
+     "lang": "pl",
+     "name": "Flip & Pour: Water Sort",
+     "desc": "Trudna kolorowa łamigłówka"
+    },
+    {
+     "lang": "pt-BR",
+     "name": "Flip & Pour: Ordenar Água",
+     "desc": "Quebra-cabeça difícil de cores"
+    },
+    {
+     "lang": "ru",
+     "name": "Flip & Pour: Сортировка воды",
+     "desc": "Непростая цветная головоломка"
+    },
+    {
+     "lang": "th",
+     "name": "Flip & Pour: Water Sort",
+     "desc": "ปริศนาขวดสีสุดท้าทาย"
+    },
+    {
+     "lang": "tr",
+     "name": "Flip & Pour: Water Sort",
+     "desc": "Zorlu renkli şişe bulmacası"
+    },
+    {
+     "lang": "vi",
+     "name": "Flip & Pour: Water Sort",
+     "desc": "Giải đố bình màu đầy thử thách"
+    },
+    {
+     "lang": "zh-Hans",
+     "name": "Flip & Pour: 倒水排序解谜",
+     "desc": "整瓶翻转，烧脑的颜色分类益智游戏"
+    },
+    {
+     "lang": "zh-Hant",
+     "name": "Flip & Pour: 倒水排序益智遊戲",
+     "desc": "整瓶翻轉，燒腦的顏色分類解謎"
+    }
+   ]
+  },
+  {
+   "id": "jp.teammutsuba.arrowout",
+   "ios": "6843948777",
+   "android": "",
+   "icon": "icons/arrowout.png",
+   "iconRev": "04ac6692",
+   "texts": [
+    {
+     "lang": "ja",
+     "name": "ほしながし: 矢印パズル",
+     "desc": "矢印を飛ばして、本物の88星座をあつめる"
+    },
+    {
+     "lang": "en",
+     "name": "Starlit Arrows: Logic Puzzle",
+     "desc": "Uncover 88 real constellations"
+    },
+    {
+     "lang": "de",
+     "name": "Starlit Arrows: Logik-Puzzle",
+     "desc": "Sammle 88 echte Sternbilder"
+    },
+    {
+     "lang": "es",
+     "name": "Starlit Arrows: Puzzle lógico",
+     "desc": "Flechas y 88 constelaciones"
+    },
+    {
+     "lang": "fr",
+     "name": "Starlit Arrows: Puzzle logique",
+     "desc": "Flèches et 88 constellations"
+    },
+    {
+     "lang": "id",
+     "name": "Starlit Arrows: Puzzle Panah",
+     "desc": "Kumpulkan 88 rasi bintang asli"
+    },
+    {
+     "lang": "it",
+     "name": "Starlit Arrows: Puzzle logico",
+     "desc": "Frecce e 88 costellazioni vere"
+    },
+    {
+     "lang": "ko",
+     "name": "Starlit Arrows: 화살표 퍼즐",
+     "desc": "화살표를 날려 실제 88개 별자리를 모아요"
+    },
+    {
+     "lang": "nl",
+     "name": "Starlit Arrows: Pijlenpuzzel",
+     "desc": "Verzamel de 88 sterrenbeelden"
+    },
+    {
+     "lang": "pl",
+     "name": "Starlit Arrows: Gra logiczna",
+     "desc": "Strzałki i 88 gwiazdozbiorów"
+    },
+    {
+     "lang": "pt-BR",
+     "name": "Starlit Arrows: Puzzle Lógico",
+     "desc": "Setas e 88 constelações reais"
+    },
+    {
+     "lang": "ru",
+     "name": "Starlit Arrows: головоломка",
+     "desc": "Собери 88 настоящих созвездий"
+    },
+    {
+     "lang": "th",
+     "name": "Starlit Arrows: ปริศนาลูกศร",
+     "desc": "ส่งลูกศร สะสม 88 กลุ่มดาวจริง"
+    },
+    {
+     "lang": "tr",
+     "name": "Starlit Arrows: Ok Bulmacası",
+     "desc": "Ok uçur, 88 takımyıldız topla"
+    },
+    {
+     "lang": "vi",
+     "name": "Starlit Arrows: Đố Mũi Tên",
+     "desc": "Thả mũi tên, gom 88 chòm sao"
+    },
+    {
+     "lang": "zh-Hans",
+     "name": "Starlit Arrows：箭头解谜",
+     "desc": "让箭头飞走，收集真实的88星座"
+    },
+    {
+     "lang": "zh-Hant",
+     "name": "Starlit Arrows：箭頭邏輯解謎",
+     "desc": "送出箭頭，收集真實的88星座"
+    }
+   ]
+  },
+  {
+   "id": "jp.teammutsuba.defrag",
+   "ios": "6844497794",
+   "android": "",
+   "icon": "icons/defrag.png",
+   "iconRev": "ffc8bb02",
+   "texts": [
+    {
+     "lang": "ja",
+     "name": "思考整理 - ながめるデフラグ",
+     "desc": "昔のパソコン画面をぼーっと見るだけ"
+    },
+    {
+     "lang": "en",
+     "name": "Mind Defrag: Retro Simulator",
+     "desc": "Watch a 90s PC disk tidy up"
+    },
+    {
+     "lang": "de",
+     "name": "Mind Defrag: Defragmentierung",
+     "desc": "90er-PC beim Ordnen zusehen"
+    },
+    {
+     "lang": "es",
+     "name": "Mind Defrag: Desfragmentador",
+     "desc": "Una PC de los 90 que se ordena"
+    },
+    {
+     "lang": "fr",
+     "name": "Mind Defrag: Défragmentation",
+     "desc": "Regardez un vieux PC se ranger"
+    },
+    {
+     "lang": "id",
+     "name": "Mind Defrag: Defragmentasi",
+     "desc": "Tonton PC jadul merapikan disk"
+    },
+    {
+     "lang": "it",
+     "name": "Mind Defrag: Deframmentazione",
+     "desc": "Un PC anni '90 che si riordina"
+    },
+    {
+     "lang": "ko",
+     "name": "Mind Defrag: 디스크 조각 모음",
+     "desc": "옛날 PC 화면을 멍하니 바라보기"
+    },
+    {
+     "lang": "nl",
+     "name": "Mind Defrag: Defragmentatie",
+     "desc": "Kijk hoe een oude pc opruimt"
+    },
+    {
+     "lang": "pl",
+     "name": "Mind Defrag: Defragmentacja",
+     "desc": "Stary pecet sprząta swój dysk"
+    },
+    {
+     "lang": "pt-BR",
+     "name": "Mind Defrag: Desfragmentador",
+     "desc": "Um PC dos anos 90 se arrumando"
+    },
+    {
+     "lang": "ru",
+     "name": "Mind Defrag: Дефрагментация",
+     "desc": "Старый ПК наводит порядок"
+    },
+    {
+     "lang": "th",
+     "name": "Mind Defrag: ดีแฟรกย้อนยุค",
+     "desc": "นั่งดูคอมยุค 90 จัดระเบียบเอง"
+    },
+    {
+     "lang": "tr",
+     "name": "Mind Defrag: Disk Birleştirme",
+     "desc": "Eski PC diskini topluyor, izle"
+    },
+    {
+     "lang": "vi",
+     "name": "Mind Defrag: Chống Phân Mảnh",
+     "desc": "Ngắm máy tính xưa tự sắp xếp"
+    },
+    {
+     "lang": "zh-Hans",
+     "name": "Mind Defrag: 磁盘碎片整理",
+     "desc": "静静看老电脑的方块慢慢排整齐"
+    },
+    {
+     "lang": "zh-Hant",
+     "name": "Mind Defrag: 磁碟重組",
+     "desc": "靜靜看舊電腦的方塊慢慢排整齊"
+    }
+   ]
+  }
+ ]
+}
